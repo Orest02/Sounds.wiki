@@ -70,7 +70,7 @@ Unfortunately, the function cannot define a new frequency and it is also **essen
 Makes the sound objects ready-to-use after the `add` function
 
 ##radd(newersound,time=0)
-Adds two sounds so that somewhere on the ''middle'' of the new sound there will be the mixed signal from the end of the sound object and the beginning of the `newsound` sound object 
+Adds two sounds so that somewhere on the ''middle'' of the new sound there will be the mixed signal from the end of the sound object and the beginning of the `newersound` sound object 
 
 * `time` -- the duration of the common mixed part
 
